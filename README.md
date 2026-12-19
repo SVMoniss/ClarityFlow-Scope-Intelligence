@@ -1,1 +1,0 @@
-# ClarityFlow-Scope-Intelligence
